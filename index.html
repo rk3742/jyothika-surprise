@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Jyothikaaaaaa✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Great+Vibes&family=Dancing+Script:wght@600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- SCREEN 1: Dark mysterious opening -->
+  <section id="screen1" class="screen active">
+    <canvas id="auroraCanvas"></canvas>
+    <canvas id="petals1"></canvas>
+    <div class="grain"></div>
+    <div class="name-streak"></div>
+    <div class="s1-content">
+      <p class="reveal-text line1">this was made for someone</p>
+      <p class="reveal-text line2">very special...</p>
+      <div class="name-wrapper">
+        <h1 class="name-reveal">Jyothikaaaaaa</h1>
+        <div class="name-glow-ring"></div>
+        <div class="name-glow-ring-2"></div>
+      </div>
+      <div class="sparkle-line">🐷 &nbsp; ♥ &nbsp; 🐷</div>
+      <button class="heart-btn" id="btn1" onclick="goTo2()">
+        <span class="heart-icon">♥</span>
+        <span class="btn-text">are you ready for your surprise?</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: Petals form a heart -->
+  <section id="screen2" class="screen">
+    <canvas id="petalCanvas"></canvas>
+    <div class="s2-content">
+      <p class="s2-waiting" id="s2waiting">something beautiful is forming for you...</p>
+      <button class="heart-btn hidden" id="btn2" onclick="goTo3()">
+        <span class="heart-icon">♥</span>
+        <span class="btn-text">keep going</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: Bestie reveal -->
+  <section id="screen3" class="screen pink-world">
+    <div class="floating-petals-bg" id="floatingBg"></div>
+    <div class="s3-content">
+      <div class="bestie-badge">✦ best bestie ✦</div>
+      <p class="s3-subtitle">the one and only,</p>
+      <h2 class="s3-name">Jyothikaaaaaaaaaaaaaaaa 🌸</h2>
+      <p class="s3-desc">a few moments made just for you — click the heart to begin</p>
+      <button class="heart-btn pink-btn" onclick="goToPhotos()">
+        <span class="heart-icon">♥</span>
+        <span class="btn-text">show me</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- HTML5 AUDIO PLAYER — Dooron Dooron -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- MUSIC INDICATOR (top-left, visible on photo + final screens) -->
+  <div class="music-bar" id="musicBar">
+    <button class="music-toggle" id="musicToggle" onclick="toggleMusic()">
+      <span class="music-icon" id="musicIcon">♪</span>
+      <span class="music-bars" id="musicBars">
+        <span></span><span></span><span></span><span></span>
+      </span>
+    </button>
+    <span class="music-label">Bairan ♪</span>
+  </div>
+
+  <!-- SCREEN 4+: CINEMATIC PHOTO EXPERIENCE -->
+  <section id="screenPhotos" class="screen">
+    <!-- Full-bleed background photo with Ken Burns -->
+    <div class="photo-bg" id="photoBg"></div>
+    <!-- Layered cinematic overlays -->
+    <div class="photo-vignette"></div>
+    <div class="photo-color-wash" id="photoColorWash"></div>
+    <!-- Sparkle stars floating over photo -->
+    <canvas id="sparkleCanvas"></canvas>
+    <!-- Floating hearts + petals ambience -->
+    <canvas id="ambienceCanvas"></canvas>
+    <!-- TOP: photo counter -->
+    <div class="photo-counter" id="photoCounter">01 · 06</div>
+    <!-- MIDDLE: progress dots -->
+    <div class="photo-dots" id="photoDots"></div>
+    <!-- BOTTOM: frosted glass caption -->
+    <div class="photo-caption-card" id="photoCaptionCard">
+      <div class="photo-caption-inner">
+        <div class="caption-eyebrow" id="captionEyebrow">memory one</div>
+        <div class="caption-name">Jyothikaaaaaaaaaaaaaaaa 🌸</div>
+      </div>
+    </div>
+    <!-- BOTTOM: big glowing heart CTA -->
+    <button class="cinematic-next-btn" id="photoNextBtn" onclick="nextPhoto()">
+      <span class="big-heart" id="bigHeart">♥</span>
+      <span class="btn-label" id="nextBtnLabel">next</span>
+    </button>
+  </section>
+
+  <!-- FINAL SCREEN -->
+  <section id="screenFinal" class="screen pink-world final-screen">
+    <canvas id="finalCanvas"></canvas>
+    <canvas id="finalHeartCanvas"></canvas>
+    <div class="floating-petals-bg" id="floatingBg3"></div>
+    <div class="final-content">
+      <div class="final-sparkle">✦</div>
+      <p class="final-from">a message, from the heart —</p>
+      <h2 class="final-quote">
+        be happy every time,<br/>
+        <em>whether I'm there or not.</em>
+      </h2>
+      <p class="final-sub">you deserve every single moment of joy, Jyothikaaaaaa 🌸</p>
+      <div class="final-hearts">♥ &nbsp; ♥ &nbsp; ♥</div>
+    </div>
+    <footer class="site-footer">made by your student 😂</footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
